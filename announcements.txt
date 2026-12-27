@@ -1,13 +1,3 @@
-EPL 🏴󠁧󠁢󠁥󠁮󠁧󠁿 26–27.12.2026
-🇦🇺 All times in AEDT (Sydney/Melbourne)
-
-📅 Saturday 26th December
-EPL01: Aston Villa vs Leeds – 11:30 PM
-
-📅 Sunday 27th December
-EPL02: Everton vs Sunderland – 2:00 AM
-EPL03: Fulham vs Brighton – 2:00 AM
-EPL04: Ipswich vs Brentford – 2:00 AM
-EPL05: Spurs vs Bournemouth – 2:00 AM
-EPL06: Hull vs Liverpool – 4:30 AM
-EPL07: Newcastle Utd vs Man City – 7:00 AM
+Welcome to Beta 1 of Reylo TV
+Please report any bugs you find or something just not quite right
+Thank you!
