@@ -1,4 +1,4 @@
-// Gaming Room V7 · optional local co-op server. Run with node server.cjs
+// Gaming Room V7.1 · optional local co-op server. Run with node server.cjs
 'use strict'
 const http = require('node:http')
 const fs = require('node:fs')
@@ -161,7 +161,7 @@ server.on('error',e=>{
   process.exit(1)
 })
 server.listen(port,'0.0.0.0',()=>{
-  console.log('\nGaming Room V7 · Local co-op\n\nOpen this on the host  '+local)
+  console.log('\nGaming Room V7.1 · Local co-op\n\nOpen this on the host  '+local)
   for(const a of addresses)console.log('On the same Wi-Fi      http://'+a+':'+port+'/')
   if(!addresses.length)console.log('No private network detected. Join Wi-Fi and restart for two devices.')
   console.log('\nUse a trusted private network. Press Control+C to stop.\n')
